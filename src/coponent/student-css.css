@@ -1,0 +1,41 @@
+/* นำเข้า Google Font: Itim */
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+
+h3.Stname, h3.stnon {
+  font-family: 'Itim', cursive;
+  font-size: 24px;
+  font-weight: normal;
+  background-image: linear-gradient(270deg,
+    #FF6B81,  /* ชมพูเข้มพาสเทล */
+    #FFA94D,  /* ส้มพาสเทลเข้ม */
+    #FFEB3B,  /* เหลืองสว่าง */
+    #69F0AE,  /* เขียวมิ้นต์เข้ม */
+    #40C4FF,  /* ฟ้าเข้มนุ่ม */
+    #FF6B81  /* วนกลับ */
+  );
+  background-size: 300% 300%;
+  animation: rainbowText 6s linear infinite;
+
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-color: #F3F0FF;
+  padding: 14px 24px;
+  border-left: 6px solid #8E7DFF;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(100, 100, 111, 0.1);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+/* Animation: สีไหลไปเรื่อย ๆ */
+@keyframes rainbowText {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
